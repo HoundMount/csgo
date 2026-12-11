@@ -1,0 +1,16 @@
+[
+  {
+    "title": "HoundMount 1.0.2",
+    "date": "12/11/2026",
+    "sections": [
+      {
+        "heading": "What's Changed",
+        "items": [
+          "New HoundMount launcher with game updates and file verification",
+          "Main menu blog now loads the latest news automatically",
+          "Fixed bugs and improved stability"
+        ]
+      }
+    ]
+  }
+]
