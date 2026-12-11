@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HoundMount CS:GO Update News</title>
+<meta name="viewport" content="width=600">
+<style>
+  /* Panel v hre: 600 x 660 px (pri 1920x1080) */
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #14181c;
+    color: #999;
+    font-family: "Bahnschrift", "Arial Narrow", Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  #panel {
+    box-sizing: border-box;
+    width: 600px;
+    height: 660px;
+    border: 2px solid #5b6168;
+    background: #1d2227;
+    overflow: hidden;
+    position: relative;
+  }
+  #head {
+    background: #2a3037;
+    padding: 12px 10px 10px 10px;
+    border-bottom: 1px solid #3a4148;
+  }
+  #head h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: bold;
+    color: #dfb90a;
+    letter-spacing: 0.5px;
+  }
+  #content {
+    position: absolute;
+    top: 52px; bottom: 44px; left: 0; right: 0;
+    padding: 10px 14px;
+    overflow-y: auto;
+  }
+  #content p { margin: 0 0 10px 0; }
+  .entry { margin: 0 0 14px 0; padding: 0 0 12px 0; border-bottom: 1px solid #333a41; }
+  .entry:last-child { border-bottom: 0; }
+  .entry h2 { margin: 0 0 2px 0; font-size: 16px; color: #ccc; font-weight: bold; }
+  .date { color: #7d848b; font-size: 12px; margin: 0 0 4px 0; }
+  ul { margin: 4px 0 0 0; padding-left: 18px; }
+  li { margin: 0 0 2px 0; }
+  a { color: #dfb90a; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  #foot {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 44px; box-sizing: border-box;
+    padding: 12px 14px;
+    background: #2a3037;
+    border-top: 1px solid #3a4148;
+    color: #7d848b; font-size: 12px;
+  }
+  /* tenky posuvnik pro Chromium */
+  #content::-webkit-scrollbar { width: 6px; }
+  #content::-webkit-scrollbar-thumb { background: #4a5158; }
+  #content::-webkit-scrollbar-track { background: #1d2227; }
+</style>
+</head>
+<body>
+<div id="panel">
+  <div id="head"><h1>HoundMount CS:GO Update News</h1></div>
+
+  <div id="content">
+    <p>This is where you can read about news and updates.</p>
+
+    <div class="entry">
+      <h2>Update 1.0</h2>
+      <p class="date">December 11, 2026</p>
+      <p>Write what's new here. You can edit this text and the list below in index.html.</p>
+      <ul>
+        <li>New change item</li>
+        <li>Another change item</li>
+        <li>Bug fixes</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h2>Welcome to GOCOUNTER 2013</h2>
+      <p class="date">December 11, 2026</p>
+      <p>Introductory post. You can add links to the server, Discord or an installation guide here.</p>
+    </div>
+  </div>
+
+  <div id="foot">lukasss895.github.io/GOCOUNTER-2013</div>
+</div>
+</body>
+</html>
